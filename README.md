@@ -47,7 +47,7 @@
 - **🛰️ 2U CubeSat Nanosatellite — ADCS & Navigation ([GreenLab Fablab Tanger](https://www.linkedin.com/company/greenlab-fablab-tanger/posts/?feedView=all)):** Responsible for the Attitude Determination, Control & Navigation subsystem, including attitude determination, inertial sensors and navigation concepts, within a 19-member engineering team *(Ongoing)*.
 
 
-- **[MILOUD – Autonomous Line-Following & Obstacle-Detection Robot](https://github.com/SalsabilRais/MILOUD-Line-Follower-Obstacle-Detection):** Arduino Uno-based four-wheel autonomous robot integrating black-line tracking, ultrasonic obstacle detection, and sensor-based motor control.
+- **[BAREBOT – Autonomous Line-Following & Obstacle-Detection Robot](https://github.com/SalsabilRais/MILOUD-Line-Follower-Obstacle-Detection):** Arduino Uno-based four-wheel autonomous robot integrating black-line tracking, ultrasonic obstacle detection, and sensor-based motor control.
 
 - **[ESP32-Weather-Station](https://github.com/SalsabilRais/ESP32-Weather-Station):** IoT environmental monitoring station using a DHT sensor, with an embedded web server for remote tracking.
 
