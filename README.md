@@ -20,7 +20,7 @@
 ### 👨‍💻 About Me
 
 - 🎓 **Currently pursuing a Bachelor's Degree in Embedded Systems** at the **Faculty of Sciences and Techniques (FST), Tangier** *(In progress — after graduating with a DEUST in Electrical Engineering & Embedded Systems, 2024–2026).*
-- 🛰️ Responsible for the **ADCS & Navigation subsystem** within a **19-member 2U CubeSat engineering team** at **[GreenLab Fablab Tanger](https://www.linkedin.com/company/greenlab-fablab-tanger/posts/?feedView=all)**.
+- 🛰️ Responsible for the **ADCS & Navigation subsystem** within a **15-member 2U CubeSat engineering team** at **[GreenLab Fablab Tanger](https://www.linkedin.com/company/greenlab-fablab-tanger/posts/?feedView=all)**.
 - 🔭 Hands-on experience with **ESP32, Arduino, Microchip, VHDL, IoT architectures, robotics and intelligent automated systems**.
 - 🧠 Creator of **ROOTCAUSE**, an interactive engineering reasoning and debugging platform designed to develop independent thinking and evidence-based problem-solving.
 - 🌱 Training for **HCIA (AI & Cloud Computing)** and competing in the **Huawei ICT Competition (Innovation Track, 2026–2027)**.
