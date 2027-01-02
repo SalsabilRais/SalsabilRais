@@ -1,116 +1,79 @@
-
-<h1 align="center">Hi 👋, I'm Salsabil Rais</h1>
-<h3 align="center">Embedded Systems Student | Aerospace, IoT & Robotics</h3>
-
 <p align="center">
-  <em>Actively seeking a Final-Year Internship (PFE) from April to June 2027 in Embedded Systems, Aerospace Electronics, IoT, or Automation.</em>
+  <img src="assets/banner.svg" alt="Salsabil Rais. Embedded systems, IoT and robotics. Looking for a PFE internship, April to June 2027." width="100%">
 </p>
 
 <p align="center">
-  <a href="https://salsabilrais.github.io/Portfolio/" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_Interactive_Portfolio-Visit_Website-ffdb70?style=for-the-badge" alt="Interactive Portfolio" />
-  </a>
-  <a href="https://salsabilrais.github.io/ROOTCAUSE/" target="_blank">
-    <img src="https://img.shields.io/badge/🧠_ROOTCAUSE-Live_Project-36dfb4?style=for-the-badge" alt="ROOTCAUSE" />
-  </a>
+  <a href="https://salsabilrais.github.io/Portfolio/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://salsabilrais.github.io/Portfolio/CV_Salsabil_Rais_EN.pdf"><b>CV (English)</b></a> &nbsp;·&nbsp;
+  <a href="https://salsabilrais.github.io/Portfolio/CV_Salsabil_Rais_FR.pdf"><b>CV (Français)</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/salsabil-rais/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="mailto:salsabil.rais.es@gmail.com"><b>Email</b></a>
 </p>
 
----
+Hi, I'm Salsabil, a Bachelor's student in Embedded Systems at FST Tangier, Morocco. I build robots, connected devices and the code that runs them.
 
-### 👨‍💻 About Me
+**I'm looking for a final-year internship (PFE) from April to June 2027** in embedded systems, aerospace electronics, robotics, IoT or automation.
 
-- 🎓 **Currently pursuing a Bachelor's Degree in Embedded Systems** at the **Faculty of Sciences and Techniques (FST), Tangier** *(In progress — after graduating with a DEUST in Electrical Engineering & Embedded Systems, 2024–2026).*
-- 🛰️ Responsible for the **ADCS & Navigation subsystem** within a **15-member 2U CubeSat engineering team** at **[GreenLab Fablab Tanger](https://www.linkedin.com/company/greenlab-fablab-tanger/posts/?feedView=all)**.
-- 🔭 Hands-on experience with **ESP32, Arduino, Microchip, VHDL, IoT architectures, robotics and intelligent automated systems**.
-- 🧠 Creator of **ROOTCAUSE**, an interactive engineering reasoning and debugging platform designed to develop independent thinking and evidence-based problem-solving.
-- 🌱 Training for **HCIA (AI & Cloud Computing)** and competing in the **Huawei ICT Competition (Innovation Track, 2026–2027)**.
-- 🏆 **2nd Prize Winner** at the official **mBot2 Robotics Competition**.
-- 🤝 Active member at **Code212** (2024–Present) and former member at **Robotech Club** (2024–2026).
-- 📫 Reach me at: **salsabil.rais.es@gmail.com**
+🛰️ **Right now:** I work on the ADCS & Navigation subsystem (how a satellite knows and controls where it points) of a 2U CubeSat, with a student team at GreenLab Fablab Tanger.
 
----
+## Projects
 
-### 🚀 Featured Projects
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SalsabilRais/ROOTCAUSE"><img src="assets/rootcause.jpg" alt="ROOTCAUSE home page" width="100%"></a>
+      <h3><a href="https://github.com/SalsabilRais/ROOTCAUSE">ROOTCAUSE</a></h3>
+      <p>A website where engineering students practise debugging. Its AI mentor asks for your hypothesis before it helps. In English, French and Arabic.</p>
+      <p><code>JavaScript</code> <code>Gemini API</code> <code>Cloudflare Workers</code></p>
+      <p><a href="https://salsabilrais.github.io/ROOTCAUSE/"><b>Try it live</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SalsabilRais/BAREBOT-Line-Follower-Obstacle-Detection"><img src="assets/barebot.jpg" alt="BAREBOT, a four-wheel robot with ultrasonic sensor eyes" width="100%"></a>
+      <h3><a href="https://github.com/SalsabilRais/BAREBOT-Line-Follower-Obstacle-Detection">BAREBOT</a></h3>
+      <p>A four-wheel robot that follows a black line and detects obstacles in its path.</p>
+      <p><code>Embedded C (AVR-GCC)</code> <code>Arduino Uno</code> <code>HC-SR04</code> <code>L298N</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SalsabilRais/ESP32-RC-Car-Controller"><img src="assets/rc-car.jpg" alt="ESP32 car next to the phone that controls it" width="100%"></a>
+      <h3><a href="https://github.com/SalsabilRais/ESP32-RC-Car-Controller">ESP32 RC car</a></h3>
+      <p>A car you drive from a phone browser over its own Wi-Fi. An infrared sensor stops it before an obstacle and sounds a buzzer.</p>
+      <p><code>C++</code> <code>ESP32</code> <code>PWM</code> <code>L298N</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SalsabilRais/ESP32-Weather-Station"><img src="assets/weather-station.jpg" alt="Phone showing live temperature and humidity from the ESP32 weather station" width="100%"></a>
+      <h3><a href="https://github.com/SalsabilRais/ESP32-Weather-Station">ESP32 weather station</a></h3>
+      <p>Measures temperature and humidity and shows them on a live web page. An RGB LED changes colour with the temperature.</p>
+      <p><code>C++</code> <code>ESP32</code> <code>DHT11</code> <code>Web server</code></p>
+    </td>
+  </tr>
+</table>
 
-- **🧠 [ROOTCAUSE — Interactive Engineering Reasoning Lab](https://salsabilrais.github.io/ROOTCAUSE/)** ([GitHub Repository](https://github.com/SalsabilRais/ROOTCAUSE)): Designed and developed an interactive engineering platform that encourages independent thinking, systematic debugging, and evidence-based problem-solving. It brings together six complementary tools:
-  - Interactive Learning Lab
-  - Engineering Training Lab
-  - Virtual Prototyping Lab
-  - Electrical Safety Checker
-  - Intelligent Investigation Lab with an AI Engineering Mentor
-  - Real Project Lab
-  
-  **Technologies:** HTML5, CSS3, JavaScript, Gemini API, Cloudflare Workers.  
-  **Languages:** English, French and Arabic.  
-  **Status:** Developed and deployed online.
+**More projects**
 
-- **🛰️ 2U CubeSat Nanosatellite — ADCS & Navigation ([GreenLab Fablab Tanger](https://www.linkedin.com/company/greenlab-fablab-tanger/posts/?feedView=all)):** Responsible for the Attitude Determination, Control & Navigation subsystem, including attitude determination, inertial sensors and navigation concepts, within a 19-member engineering team *(Ongoing)*.
+- 🚘 **[Smart Driver Safety System](https://github.com/SalsabilRais/Smart-Driver-Safety-System):** uses a webcam to detect drowsiness, yawning, phone use and distraction, then warns the driver. `Python` `OpenCV` `MediaPipe` `YOLOv8`
+- 🥈 **[mBot2 line follower](https://github.com/SalsabilRais/Line-Follower-Robot-mBot2):** won 2nd place in the Robotech Club competition at FST Tangier. `mBlock` `CyberPi`
+- 🌦️ **[Cloud weather station](https://wokwi.com/projects/483861862082970625):** a simulated ESP32 that sends sensor data to Adafruit IO. `MQTT/TLS` `Wokwi`
+- 💡 **[ESP32 LED control](https://github.com/SalsabilRais/ESP32-LED-Control):** switches an LED on and off from a web page. `C++` `HTTP`
 
+## Skills
 
-- **[BAREBOT – Autonomous Line-Following & Obstacle-Detection Robot](https://github.com/SalsabilRais/MILOUD-Line-Follower-Obstacle-Detection):** Arduino Uno-based four-wheel autonomous robot integrating black-line tracking, ultrasonic obstacle detection, and sensor-based motor control.
+| | |
+|:--|:--|
+| **Languages** | C, Embedded C, C++, Python, VHDL, JavaScript |
+| **Hardware** | ESP32, Arduino, Microchip, sensors, motor drivers |
+| **Protocols** | UART, I2C, SPI, Wi-Fi, MQTT |
+| **Design and simulation** | Proteus, Tinkercad, SolidWorks |
+| **Tools** | Git, GitHub, Arduino IDE, mBlock, Notion |
 
-- **[ESP32-Weather-Station](https://github.com/SalsabilRais/ESP32-Weather-Station):** IoT environmental monitoring station using a DHT sensor, with an embedded web server for remote tracking.
+## Education and activities
 
-- **[ESP32-RC-Car-Controller](https://github.com/SalsabilRais/ESP32-RC-Car-Controller):** Wireless communication link between a custom controller and a mobile robot for precise actuator control.
+- 🎓 Bachelor's in Embedded Systems, FST Tangier (in progress), after a DEUST in Electrical Engineering & Embedded Systems (2024–2026)
+- ☁️ Huawei ICT Competition 2026–2027, Innovation Track, with HCIA training in AI and Cloud Computing (in progress)
+- 💻 Member of Code212 since 2024, and of Robotech Club from 2024 to 2026
+- 🗣️ Arabic (native), French and English (fluent)
 
-- **[Driver-Alert-System](https://github.com/SalsabilRais/Driver-Alert-System):** Real-time driver drowsiness and distraction detection using Python and OpenCV.
+## Contact
 
-- **[Line-Follower-Robot-mBot2](https://github.com/SalsabilRais/Line-Follower-Robot-mBot2):** Autonomous robot with an IR-based trajectory correction algorithm *(Awarded 2nd Prize)*.
-
----
-
-### 💻 Tech Stack & Tools
-
-<p align="left">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/VHDL-543978?style=for-the-badge&logo=v&logoColor=white" alt="VHDL" />
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white" alt="Arduino" />
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
-  <img src="https://img.shields.io/badge/Microchip-EE3124?style=for-the-badge&logo=microchip&logoColor=white" alt="Microchip" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Gemini_AI-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini AI" />
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
-  <img src="https://img.shields.io/badge/Proteus-00599C?style=for-the-badge&logo=electronicarts&logoColor=white" alt="Proteus" />
-  <img src="https://img.shields.io/badge/SolidWorks-FF0000?style=for-the-badge&logo=dassaultsystemes&logoColor=white" alt="SolidWorks" />
-  <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
-
-- **Programming Languages:** C, Embedded C, C++, Python, VHDL, JavaScript.
-- **Microcontrollers & Hardware:** ESP32, Arduino, Microchip, sensors (IR, ultrasonic, gyroscope, DHT), serial protocols.
-- **Embedded Systems & Electronics:** GPIO, PWM, ADC, I2C, SPI, UART, digital electronics and IoT architectures.
-- **Web Development & AI:** HTML5, CSS3, JavaScript, Gemini API, Cloudflare Workers.
-- **Software & Simulation:** Arduino IDE, Proteus, mBlock, Tinkercad, Circuit Designer Simulator, SolidWorks.
-- **Version Control & Deployment:** Git, GitHub, GitHub Pages, Cloudflare Workers.
-- **Project Management:** Notion (databases, task tracking and workflows).
-
----
-
-### 🌐 Connect with me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/salsabil-rais/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="35" width="35" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.instagram.com/our_world_3d/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="35" width="35" />
-  </a>
-</p>
-
----
-
-### 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SalsabilRais&layout=compact&theme=default" alt="Most Used Languages" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api?username=SalsabilRais&show_icons=true&theme=default" alt="Salsabil's GitHub Stats" height="165" />
-</p>
-
-<p align="left">
-  <img src="https://streak-stats.demolab.com?user=SalsabilRais&theme=default" alt="GitHub Streak" />
-</p>
+Have an internship, or a project we could build together? Write to me at **salsabil.rais.es@gmail.com** or on [LinkedIn](https://www.linkedin.com/in/salsabil-rais/). I'm also on [Instagram](https://www.instagram.com/our_world_3d/).
