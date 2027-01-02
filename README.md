@@ -14,7 +14,7 @@ Hi, I'm Salsabil, a Bachelor's student in Embedded Systems at FST Tangier, Moroc
 
 **I'm looking for a final-year internship (PFE) from April to June 2027** in embedded systems, aerospace electronics, robotics, IoT or automation.
 
-🛰️ **Right now:** I work on the ADCS & Navigation subsystem (how a satellite knows and controls where it points) of a 2U CubeSat, with a student team at GreenLab Fablab Tanger.
+🛰️ **Right now:** I'm a member of the ADCS & Navigation team (how a satellite knows and controls where it points) for a 2U CubeSat, built by a 17-person student team at GreenLab Fablab Tanger.
 
 ## Projects
 
